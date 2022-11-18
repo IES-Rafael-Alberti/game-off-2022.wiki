@@ -1,39 +1,37 @@
 # Inicio
 
-# Title Page
+# Historia y experiencia de juego
 
-# Story and Gameplay
+# Flujo de juego
 
-# Game Flow
+# Personajes y controles
 
-# Character and Controls
+# Conceptos principales del juego y características específicas de la plataforma
 
-# Main Gameplay Concepts and Platform Specific Features
+# Mundo del juego
 
-# Game World
+# Interfaz
 
-# Interface
+# Mecanicas y power-ups
 
-# Mechanics and Power-Ups
+# Enemigos y jefes
 
-# Enemies and Bosses
+# Material bonus y competencia
 
-# CutScenes , Bonus Material, and Comps
-
-# List of cliches
-Snail pace.  
-Wolf in sheep's clothing.  
-A journey of a thousand milles begin with the first step.  
-The more we learn the less we know.  
-A bird in the hand is worth two in the bush.  
-Baker's dozen.  
-Bang of about.  
-Batter safe than sorry.  
-French baker.  
-Whaterver doesn't kill you makes you stronger.  
-Boys will be boys.  
-Water is deadly for the hero.  
-Backwards day.  
-Safety net.  
-Money doesn't grow on the trees.  
+# Lista de clichés
+A paso de caracol.  
+Lobo con piel de cordero.  
+Un largo camino comienza con un primer paso.  
+Cuanto mas aprendemos, menos sabemos.  
+Más vale pájaro en mano que ciento volando.  
+Docena de fraile.  
+El pnj pesado.  
+Más vale prevenir que curar.  
+Panadero francés.  
+Lo que no te mata te hace más fuerte.  
+Hombres siendo hombres.  
+El agua es letal para el héroe.  
+Dia al revés.  
+Red de seguridad.  
+EL dinero no crece en los arboles.  
 
