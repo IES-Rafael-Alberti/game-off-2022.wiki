@@ -1,10 +1,10 @@
 # Home
 
 # Title Page
-Pataforms: PC. 
-Target Audience: All. 
-Rating: PEGI 3 
-Release Date: 1/12/2022. 
+Pataforms: PC.  
+Target Audience: All.  
+Rating: PEGI 3  
+Release Date: 1/12/2022.  
 
 # Story and Gameplay
 The story revolves around Maurice, a baker. One day the king from Very very close kingdom announced he would be offering a ludicrous amount of money to the person who brought back his daughter who had gone missing. With that in mind, Maurice gears up with the first thing he could grab and begins his quest to retrieve the princess.
